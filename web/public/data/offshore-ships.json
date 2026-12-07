@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-06T23:07:04+02:00",
+  "generatedAt": "2026-12-07T04:50:59+02:00",
   "sourceMode": "api-cache",
   "coverageLabel": "Baie de Saint-Nazaire : La Baule, Le Pouliguen, mouillages Loire/Donges",
   "center": {
     "lat": 47.21,
     "lon": -2.36
   },
-  "lastRefreshAttemptAt": "2026-12-06T23:07:04+02:00",
+  "lastRefreshAttemptAt": "2026-12-07T04:50:59+02:00",
   "lastVesselApiAttemptAt": "2026-11-07T14:27:17+02:00",
   "refreshProvider": "aisstream",
   "refreshStatus": "live",
-  "refreshMessage": "Capture AISstream active : 31 navire(s) dans la baie de Saint-Nazaire.",
+  "refreshMessage": "Capture AISstream active : 28 navire(s) dans la baie de Saint-Nazaire.",
   "refreshStats": {
-    "rawRecords": 44,
-    "positionedRecords": 44,
-    "inAreaRecords": 31,
-    "uniqueInAreaShips": 31
+    "rawRecords": 40,
+    "positionedRecords": 40,
+    "inAreaRecords": 28,
+    "uniqueInAreaShips": 28
   },
   "notes": [
     "Cache AISstream généré depuis une capture WebSocket de 360 s.",
@@ -27,34 +27,125 @@
   ],
   "ships": [
     {
-      "mmsi": "229632000",
-      "imo": "9669653",
-      "name": "CIELO DI GAETA",
-      "callSign": "9HA3467",
-      "flagCountry": "Malta",
-      "flagCode": "MT",
-      "vesselType": "Tanker",
-      "vesselTypeGroup": "Tanker",
-      "lengthM": 183,
-      "beamM": 32,
+      "mmsi": "227004860",
+      "imo": "",
+      "name": "ANDRE GENDRE",
+      "flagCountry": "France",
+      "flagCode": "FR",
+      "vesselType": "Navire AIS",
+      "vesselTypeGroup": "Other",
+      "lengthM": 0,
+      "grossTonnage": 0,
+      "speedKnots": 0,
+      "headingDeg": 0,
+      "courseDeg": 0,
+      "navStatus": "Immobile ou très lent",
+      "statusGroup": "Anchored",
+      "destination": "Non déclarée",
+      "lastDeparturePort": {
+        "name": "Non connu",
+        "country": "non confirmé"
+      },
+      "anchorStartedAt": "2026-12-06 22:03:41.469943062 +0000 UTC",
+      "position": {
+        "lat": 47.28395,
+        "lon": -2.19968
+      },
+      "updatedAt": "2026-12-07 03:50:15.437964752 +0000 UTC",
+      "areaName": "Estuaire de la Loire / Saint-Nazaire",
+      "cargoContext": "Position réelle captée depuis le signal public du navire ; détails statiques conservés par MMSI quand le flux les transmet.",
+      "sourceConfidence": "high"
+    },
+    {
+      "mmsi": "250013821",
+      "imo": "",
+      "name": "ARKLOW RALLY",
+      "flagCountry": "Ireland",
+      "flagCode": "IE",
+      "vesselType": "Navire AIS",
+      "vesselTypeGroup": "Other",
+      "lengthM": 0,
+      "grossTonnage": 0,
+      "speedKnots": 0.1,
+      "headingDeg": 59,
+      "courseDeg": 22.9,
+      "navStatus": "Au mouillage",
+      "statusGroup": "Anchored",
+      "destination": "Non déclarée",
+      "lastDeparturePort": {
+        "name": "Non connu",
+        "country": "non confirmé"
+      },
+      "anchorStartedAt": null,
+      "position": {
+        "lat": 47.14496333333333,
+        "lon": -2.4260733333333335
+      },
+      "updatedAt": "2026-12-07 03:48:10.290743133 +0000 UTC",
+      "areaName": "Mouillage extérieur sud Loire",
+      "cargoContext": "Position réelle captée depuis le signal public du navire ; détails statiques conservés par MMSI quand le flux les transmet.",
+      "sourceConfidence": "high"
+    },
+    {
+      "mmsi": "228174580",
+      "imo": "",
+      "name": "CERCLE D OR",
+      "flagCountry": "France",
+      "flagCode": "FR",
+      "vesselType": "Navire AIS",
+      "vesselTypeGroup": "Other",
+      "lengthM": 10,
+      "beamM": 4,
       "grossTonnage": 0,
       "speedKnots": 0,
       "headingDeg": 0,
       "courseDeg": null,
       "navStatus": "Immobile ou très lent",
       "statusGroup": "Anchored",
-      "destination": "FR DON",
+      "destination": "Non déclarée",
       "lastDeparturePort": {
         "name": "Non connu",
         "country": "non confirmé"
       },
-      "eta": "2026-12-01T00:00:00.000Z",
       "anchorStartedAt": null,
       "position": {
-        "lat": 47.30556,
-        "lon": -2.09697
+        "lat": 47.29701,
+        "lon": -2.51329
       },
-      "updatedAt": "2026-12-06 22:06:58.168146901 +0000 UTC",
+      "updatedAt": "2026-12-07 03:47:47.97096876 +0000 UTC",
+      "areaName": "Mouillage extérieur au large de La Baule",
+      "cargoContext": "Position réelle captée depuis le signal public du navire ; détails statiques conservés par MMSI quand le flux les transmet.",
+      "sourceConfidence": "high"
+    },
+    {
+      "mmsi": "228020700",
+      "imo": "9383558",
+      "name": "CITY OF HAMBURG",
+      "callSign": "FNOA   ",
+      "flagCountry": "France",
+      "flagCode": "FR",
+      "vesselType": "Cargo lourd ou spécialisé",
+      "vesselTypeGroup": "Cargo",
+      "lengthM": 125,
+      "beamM": 26,
+      "grossTonnage": 0,
+      "speedKnots": 0,
+      "headingDeg": 0,
+      "courseDeg": null,
+      "navStatus": "Immobile ou très lent",
+      "statusGroup": "Anchored",
+      "destination": "FR MTX",
+      "lastDeparturePort": {
+        "name": "Non connu",
+        "country": "non confirmé"
+      },
+      "eta": "2026-12-06T12:00:00.000Z",
+      "anchorStartedAt": null,
+      "position": {
+        "lat": 47.30512,
+        "lon": -2.11006
+      },
+      "updatedAt": "2026-12-07 03:50:10.012021023 +0000 UTC",
       "areaName": "Estuaire de la Loire / Saint-Nazaire",
       "cargoContext": "Position réelle captée depuis le signal public du navire ; détails statiques conservés par MMSI quand le flux les transmet.",
       "sourceConfidence": "high"
@@ -84,10 +175,43 @@
       "eta": "2026-12-04T08:00:00.000Z",
       "anchorStartedAt": "2026-12-06 03:29:37.538847989 +0000 UTC",
       "position": {
-        "lat": 47.12266,
-        "lon": -2.43962
+        "lat": 47.12089,
+        "lon": -2.44161
       },
-      "updatedAt": "2026-12-06 22:01:40.472978046 +0000 UTC",
+      "updatedAt": "2026-12-07 03:49:41.009615299 +0000 UTC",
+      "areaName": "Mouillage extérieur sud Loire",
+      "cargoContext": "Position réelle captée depuis le signal public du navire ; détails statiques conservés par MMSI quand le flux les transmet.",
+      "sourceConfidence": "high"
+    },
+    {
+      "mmsi": "538003606",
+      "imo": "9392042",
+      "name": "GAS EXELERO",
+      "callSign": "V7RZ5  ",
+      "flagCountry": "Marshall Islands",
+      "flagCode": "MH",
+      "vesselType": "Tanker",
+      "vesselTypeGroup": "Tanker",
+      "lengthM": 96,
+      "beamM": 15,
+      "grossTonnage": 0,
+      "speedKnots": 0,
+      "headingDeg": 0,
+      "courseDeg": null,
+      "navStatus": "Immobile ou très lent",
+      "statusGroup": "Anchored",
+      "destination": "FR DON",
+      "lastDeparturePort": {
+        "name": "Non connu",
+        "country": "non confirmé"
+      },
+      "eta": "2026-12-03T12:00:00.000Z",
+      "anchorStartedAt": null,
+      "position": {
+        "lat": 47.13244,
+        "lon": -2.42178
+      },
+      "updatedAt": "2026-12-07 03:48:09.038981874 +0000 UTC",
       "areaName": "Mouillage extérieur sud Loire",
       "cargoContext": "Position réelle captée depuis le signal public du navire ; détails statiques conservés par MMSI quand le flux les transmet.",
       "sourceConfidence": "high"
@@ -113,46 +237,46 @@
         "name": "Non connu",
         "country": "non confirmé"
       },
-      "anchorStartedAt": null,
+      "anchorStartedAt": "2026-12-06 22:01:23.912085828 +0000 UTC",
       "position": {
-        "lat": 47.25793,
-        "lon": -2.34924
+        "lat": 47.25794,
+        "lon": -2.34922
       },
-      "updatedAt": "2026-12-06 22:01:23.912085828 +0000 UTC",
+      "updatedAt": "2026-12-07 03:49:14.431400179 +0000 UTC",
       "areaName": "Approche Saint-Nazaire",
       "cargoContext": "Position réelle captée depuis le signal public du navire ; détails statiques conservés par MMSI quand le flux les transmet.",
       "sourceConfidence": "high"
     },
     {
-      "mmsi": "304343000",
-      "imo": "9736195",
-      "name": "KEITH",
-      "callSign": "V2HD5  ",
-      "flagCountry": "Antigua and Barbuda",
-      "flagCode": "AG",
-      "vesselType": "Cargo",
-      "vesselTypeGroup": "Cargo",
-      "lengthM": 147,
-      "beamM": 23,
+      "mmsi": "636021944",
+      "imo": "9935636",
+      "name": "KRITI ENERGY",
+      "callSign": "5LGL4  ",
+      "flagCountry": "Liberia",
+      "flagCode": "LR",
+      "vesselType": "Tanker",
+      "vesselTypeGroup": "Tanker",
+      "lengthM": 274,
+      "beamM": 48,
       "grossTonnage": 0,
-      "speedKnots": 0.3,
-      "headingDeg": 181,
-      "courseDeg": 95.3,
-      "navStatus": "Au mouillage",
+      "speedKnots": 0,
+      "headingDeg": 0,
+      "courseDeg": null,
+      "navStatus": "Immobile ou très lent",
       "statusGroup": "Anchored",
-      "destination": "GBPHD>FRSNR",
+      "destination": "FRDON",
       "lastDeparturePort": {
         "name": "Non connu",
         "country": "non confirmé"
       },
-      "eta": "2026-12-03T17:00:00.000Z",
-      "anchorStartedAt": "2026-12-06 13:55:44.575318036 +0000 UTC",
+      "eta": "2026-11-28T21:00:00.000Z",
+      "anchorStartedAt": null,
       "position": {
-        "lat": 47.13299166666666,
-        "lon": -2.4507600000000003
+        "lat": 47.30527,
+        "lon": -2.10518
       },
-      "updatedAt": "2026-12-06 22:01:28.075485976 +0000 UTC",
-      "areaName": "Mouillage extérieur sud Loire",
+      "updatedAt": "2026-12-07 03:50:08.825902325 +0000 UTC",
+      "areaName": "Estuaire de la Loire / Saint-Nazaire",
       "cargoContext": "Position réelle captée depuis le signal public du navire ; détails statiques conservés par MMSI quand le flux les transmet.",
       "sourceConfidence": "high"
     },
@@ -181,171 +305,18 @@
       "eta": "2026-12-05T06:00:00.000Z",
       "anchorStartedAt": "2026-12-06 13:55:16.203455074 +0000 UTC",
       "position": {
-        "lat": 47.10626,
-        "lon": -2.45514
+        "lat": 47.10359,
+        "lon": -2.45988
       },
-      "updatedAt": "2026-12-06 22:02:24.671006233 +0000 UTC",
+      "updatedAt": "2026-12-07 03:50:24.895720371 +0000 UTC",
       "areaName": "Mouillage extérieur sud Loire",
-      "cargoContext": "Position réelle captée depuis le signal public du navire ; détails statiques conservés par MMSI quand le flux les transmet.",
-      "sourceConfidence": "high"
-    },
-    {
-      "mmsi": "227004860",
-      "imo": "",
-      "name": "MMSI 227004860",
-      "flagCountry": "France",
-      "flagCode": "FR",
-      "vesselType": "Navire AIS",
-      "vesselTypeGroup": "Other",
-      "lengthM": 0,
-      "grossTonnage": 0,
-      "speedKnots": 0,
-      "headingDeg": 0,
-      "courseDeg": 0,
-      "navStatus": "Immobile ou très lent",
-      "statusGroup": "Anchored",
-      "destination": "Non déclarée",
-      "lastDeparturePort": {
-        "name": "Non connu",
-        "country": "non confirmé"
-      },
-      "anchorStartedAt": null,
-      "position": {
-        "lat": 47.283993333333335,
-        "lon": -2.1997066666666667
-      },
-      "updatedAt": "2026-12-06 22:03:41.469943062 +0000 UTC",
-      "areaName": "Estuaire de la Loire / Saint-Nazaire",
-      "cargoContext": "Position réelle captée depuis le signal public du navire ; détails statiques conservés par MMSI quand le flux les transmet.",
-      "sourceConfidence": "high"
-    },
-    {
-      "mmsi": "227464290",
-      "imo": "",
-      "name": "MMSI 227464290",
-      "flagCountry": "France",
-      "flagCode": "FR",
-      "vesselType": "Navire AIS",
-      "vesselTypeGroup": "Other",
-      "lengthM": 0,
-      "grossTonnage": 0,
-      "speedKnots": 0.1,
-      "headingDeg": 0,
-      "courseDeg": 64.8,
-      "navStatus": "Immobile ou très lent",
-      "statusGroup": "Anchored",
-      "destination": "Non déclarée",
-      "lastDeparturePort": {
-        "name": "Non connu",
-        "country": "non confirmé"
-      },
-      "anchorStartedAt": null,
-      "position": {
-        "lat": 47.114356666666666,
-        "lon": -2.10073
-      },
-      "updatedAt": "2026-12-06 22:04:03.008343423 +0000 UTC",
-      "areaName": "Mouillage extérieur sud Loire",
-      "cargoContext": "Position réelle captée depuis le signal public du navire ; détails statiques conservés par MMSI quand le flux les transmet.",
-      "sourceConfidence": "high"
-    },
-    {
-      "mmsi": "227560910",
-      "imo": "",
-      "name": "MMSI 227560910",
-      "flagCountry": "France",
-      "flagCode": "FR",
-      "vesselType": "Sailing vessel",
-      "vesselTypeGroup": "Other",
-      "lengthM": 11,
-      "beamM": 4,
-      "grossTonnage": 0,
-      "speedKnots": 0,
-      "headingDeg": 0,
-      "courseDeg": null,
-      "navStatus": "Immobile ou très lent",
-      "statusGroup": "Anchored",
-      "destination": "Non déclarée",
-      "lastDeparturePort": {
-        "name": "Non connu",
-        "country": "non confirmé"
-      },
-      "anchorStartedAt": null,
-      "position": {
-        "lat": 47.25856,
-        "lon": -2.34927
-      },
-      "updatedAt": "2026-12-06 22:05:30.231020237 +0000 UTC",
-      "areaName": "Approche Saint-Nazaire",
-      "cargoContext": "Position réelle captée depuis le signal public du navire ; détails statiques conservés par MMSI quand le flux les transmet.",
-      "sourceConfidence": "high"
-    },
-    {
-      "mmsi": "227973140",
-      "imo": "",
-      "name": "MMSI 227973140",
-      "flagCountry": "France",
-      "flagCode": "FR",
-      "vesselType": "Sailing vessel",
-      "vesselTypeGroup": "Other",
-      "lengthM": 13,
-      "beamM": 4,
-      "grossTonnage": 0,
-      "speedKnots": 0,
-      "headingDeg": 0,
-      "courseDeg": 360,
-      "navStatus": "Immobile ou très lent",
-      "statusGroup": "Anchored",
-      "destination": "Non déclarée",
-      "lastDeparturePort": {
-        "name": "Non connu",
-        "country": "non confirmé"
-      },
-      "anchorStartedAt": null,
-      "position": {
-        "lat": 47.258138333333335,
-        "lon": -2.3495316666666666
-      },
-      "updatedAt": "2026-12-06 22:03:58.478689119 +0000 UTC",
-      "areaName": "Approche Saint-Nazaire",
-      "cargoContext": "Position réelle captée depuis le signal public du navire ; détails statiques conservés par MMSI quand le flux les transmet.",
-      "sourceConfidence": "high"
-    },
-    {
-      "mmsi": "228026750",
-      "imo": "",
-      "name": "MMSI 228026750",
-      "flagCountry": "France",
-      "flagCode": "FR",
-      "vesselType": "Pleasure craft",
-      "vesselTypeGroup": "Other",
-      "lengthM": 18,
-      "beamM": 5,
-      "grossTonnage": 0,
-      "speedKnots": 0,
-      "headingDeg": 0,
-      "courseDeg": null,
-      "navStatus": "Immobile ou très lent",
-      "statusGroup": "Anchored",
-      "destination": "Non déclarée",
-      "lastDeparturePort": {
-        "name": "Non connu",
-        "country": "non confirmé"
-      },
-      "anchorStartedAt": null,
-      "position": {
-        "lat": 47.25715,
-        "lon": -2.35026
-      },
-      "updatedAt": "2026-12-06 22:02:30.640422552 +0000 UTC",
-      "areaName": "Baie du Pouliguen / La Baule",
       "cargoContext": "Position réelle captée depuis le signal public du navire ; détails statiques conservés par MMSI quand le flux les transmet.",
       "sourceConfidence": "high"
     },
     {
       "mmsi": "228052510",
       "imo": "",
-      "name": "MMSI 228052510",
+      "name": "MATAO",
       "flagCountry": "France",
       "flagCode": "FR",
       "vesselType": "Navire AIS",
@@ -362,12 +333,45 @@
         "name": "Non connu",
         "country": "non confirmé"
       },
+      "anchorStartedAt": "2026-12-06 22:02:09.081602937 +0000 UTC",
+      "position": {
+        "lat": 47.108925,
+        "lon": -2.1144616666666667
+      },
+      "updatedAt": "2026-12-07 03:50:07.143177754 +0000 UTC",
+      "areaName": "Mouillage extérieur sud Loire",
+      "cargoContext": "Position réelle captée depuis le signal public du navire ; détails statiques conservés par MMSI quand le flux les transmet.",
+      "sourceConfidence": "high"
+    },
+    {
+      "mmsi": "477681500",
+      "imo": "9705287",
+      "name": "NIGHTINGALE ISLAND",
+      "callSign": "VRTX3  ",
+      "flagCountry": "Hong Kong",
+      "flagCode": "HK",
+      "vesselType": "Cargo",
+      "vesselTypeGroup": "Cargo",
+      "lengthM": 200,
+      "beamM": 32,
+      "grossTonnage": 0,
+      "speedKnots": 0,
+      "headingDeg": 0,
+      "courseDeg": null,
+      "navStatus": "Immobile ou très lent",
+      "statusGroup": "Anchored",
+      "destination": "FR NTE",
+      "lastDeparturePort": {
+        "name": "Non connu",
+        "country": "non confirmé"
+      },
+      "eta": "2026-12-04T17:30:00.000Z",
       "anchorStartedAt": null,
       "position": {
-        "lat": 47.108915,
-        "lon": -2.1144933333333333
+        "lat": 47.12274,
+        "lon": -2.4627
       },
-      "updatedAt": "2026-12-06 22:02:09.081602937 +0000 UTC",
+      "updatedAt": "2026-12-07 03:50:25.442047013 +0000 UTC",
       "areaName": "Mouillage extérieur sud Loire",
       "cargoContext": "Position réelle captée depuis le signal public du navire ; détails statiques conservés par MMSI quand le flux les transmet.",
       "sourceConfidence": "high"
@@ -395,12 +399,12 @@
         "country": "non confirmé"
       },
       "eta": "2026-11-23T17:05:00.000Z",
-      "anchorStartedAt": null,
+      "anchorStartedAt": "2026-12-06 22:05:12.317766614 +0000 UTC",
       "position": {
         "lat": 47.28493,
         "lon": -2.19749
       },
-      "updatedAt": "2026-12-06 22:05:12.317766614 +0000 UTC",
+      "updatedAt": "2026-12-07 03:47:40.886966851 +0000 UTC",
       "areaName": "Estuaire de la Loire / Saint-Nazaire",
       "cargoContext": "Position réelle captée depuis le signal public du navire ; détails statiques conservés par MMSI quand le flux les transmet.",
       "sourceConfidence": "high"
@@ -418,9 +422,9 @@
       "beamM": 10,
       "grossTonnage": 0,
       "speedKnots": 0,
-      "headingDeg": 0,
-      "courseDeg": null,
-      "navStatus": "Immobile ou très lent",
+      "headingDeg": 51,
+      "courseDeg": 29.3,
+      "navStatus": "Au mouillage",
       "statusGroup": "Anchored",
       "destination": "SAINT NAZAIRE",
       "lastDeparturePort": {
@@ -428,177 +432,103 @@
         "country": "non confirmé"
       },
       "eta": "2027-07-19T00:01:00.000Z",
-      "anchorStartedAt": null,
+      "anchorStartedAt": "2026-12-06 22:06:38.669067425 +0000 UTC",
       "position": {
-        "lat": 47.12758,
-        "lon": -2.36422
+        "lat": 47.127158333333334,
+        "lon": -2.3653383333333333
       },
-      "updatedAt": "2026-12-06 22:06:38.669067425 +0000 UTC",
+      "updatedAt": "2026-12-07 03:48:45.626767799 +0000 UTC",
       "areaName": "Mouillage extérieur sud Loire",
       "cargoContext": "Position réelle captée depuis le signal public du navire ; détails statiques conservés par MMSI quand le flux les transmet.",
       "sourceConfidence": "high"
     },
     {
-      "mmsi": "226340000",
-      "imo": "9803649",
-      "name": "SANDVIKEN",
-      "callSign": "FLBS   ",
+      "mmsi": "227464290",
+      "imo": "",
+      "name": "SALINA",
       "flagCountry": "France",
       "flagCode": "FR",
-      "vesselType": "Tanker",
-      "vesselTypeGroup": "Tanker",
-      "lengthM": 130,
-      "beamM": 21,
+      "vesselType": "Navire AIS",
+      "vesselTypeGroup": "Other",
+      "lengthM": 0,
       "grossTonnage": 0,
       "speedKnots": 0,
       "headingDeg": 0,
       "courseDeg": null,
       "navStatus": "Immobile ou très lent",
       "statusGroup": "Anchored",
-      "destination": "FR DON",
+      "destination": "Non déclarée",
       "lastDeparturePort": {
         "name": "Non connu",
         "country": "non confirmé"
       },
-      "eta": "2026-12-04T16:00:00.000Z",
-      "anchorStartedAt": "2026-12-06 13:55:36.871816481 +0000 UTC",
+      "anchorStartedAt": "2026-12-06 22:04:03.008343423 +0000 UTC",
       "position": {
-        "lat": 47.14472,
-        "lon": -2.44858
+        "lat": 47.11436,
+        "lon": -2.1007
       },
-      "updatedAt": "2026-12-06 22:01:35.894187124 +0000 UTC",
+      "updatedAt": "2026-12-07 03:46:46.463289342 +0000 UTC",
       "areaName": "Mouillage extérieur sud Loire",
       "cargoContext": "Position réelle captée depuis le signal public du navire ; détails statiques conservés par MMSI quand le flux les transmet.",
       "sourceConfidence": "high"
     },
     {
-      "mmsi": "255806133",
-      "imo": "9432517",
-      "name": "SIDER MONICA",
-      "callSign": "CQAC3  ",
-      "flagCountry": "Portugal",
-      "flagCode": "PT",
-      "vesselType": "Cargo",
-      "vesselTypeGroup": "Cargo",
-      "lengthM": 108,
-      "beamM": 18,
+      "mmsi": "228026750",
+      "imo": "",
+      "name": "SURYA",
+      "flagCountry": "France",
+      "flagCode": "FR",
+      "vesselType": "Pleasure craft",
+      "vesselTypeGroup": "Other",
+      "lengthM": 18,
+      "beamM": 5,
       "grossTonnage": 0,
       "speedKnots": 0,
       "headingDeg": 0,
-      "courseDeg": null,
+      "courseDeg": 360,
       "navStatus": "Immobile ou très lent",
       "statusGroup": "Anchored",
-      "destination": "FRMTX",
+      "destination": "Non déclarée",
       "lastDeparturePort": {
         "name": "Non connu",
         "country": "non confirmé"
       },
-      "eta": "2026-12-01T10:00:00.000Z",
-      "anchorStartedAt": "2026-12-06 03:25:36.114013335 +0000 UTC",
+      "anchorStartedAt": "2026-12-06 22:02:30.640422552 +0000 UTC",
       "position": {
-        "lat": 47.13639,
-        "lon": -2.43213
+        "lat": 47.257165,
+        "lon": -2.35025
       },
-      "updatedAt": "2026-12-06 22:01:38.408366742 +0000 UTC",
-      "areaName": "Mouillage extérieur sud Loire",
+      "updatedAt": "2026-12-07 03:50:53.860835491 +0000 UTC",
+      "areaName": "Baie du Pouliguen / La Baule",
       "cargoContext": "Position réelle captée depuis le signal public du navire ; détails statiques conservés par MMSI quand le flux les transmet.",
       "sourceConfidence": "high"
     },
     {
-      "mmsi": "226344000",
-      "imo": "9803651",
-      "name": "SKUTEVIKEN",
-      "callSign": "FLCN   ",
-      "flagCountry": "France",
-      "flagCode": "FR",
-      "vesselType": "Tanker",
-      "vesselTypeGroup": "Tanker",
-      "lengthM": 130,
-      "beamM": 20,
+      "mmsi": "352005282",
+      "imo": "",
+      "name": "UM JIANGSU",
+      "flagCountry": "Panama",
+      "flagCode": "PA",
+      "vesselType": "Navire AIS",
+      "vesselTypeGroup": "Other",
+      "lengthM": 0,
       "grossTonnage": 0,
       "speedKnots": 0.1,
-      "headingDeg": 181,
-      "courseDeg": 91.2,
+      "headingDeg": 52,
+      "courseDeg": 305.6,
       "navStatus": "Au mouillage",
       "statusGroup": "Anchored",
-      "destination": "FR DON",
+      "destination": "Non déclarée",
       "lastDeparturePort": {
         "name": "Non connu",
         "country": "non confirmé"
       },
-      "eta": "2026-12-05T04:00:00.000Z",
-      "anchorStartedAt": "2026-12-06 13:54:37.70301748 +0000 UTC",
-      "position": {
-        "lat": 47.140011666666666,
-        "lon": -2.40632
-      },
-      "updatedAt": "2026-12-06 22:04:05.090249426 +0000 UTC",
-      "areaName": "Mouillage extérieur sud Loire",
-      "cargoContext": "Position réelle captée depuis le signal public du navire ; détails statiques conservés par MMSI quand le flux les transmet.",
-      "sourceConfidence": "high"
-    },
-    {
-      "mmsi": "228024800",
-      "imo": "9598751",
-      "name": "ST PIERRE",
-      "callSign": "FIDX   ",
-      "flagCountry": "France",
-      "flagCode": "FR",
-      "vesselType": "Cargo",
-      "vesselTypeGroup": "Cargo",
-      "lengthM": 84,
-      "beamM": 15,
-      "grossTonnage": 0,
-      "speedKnots": 0,
-      "headingDeg": 0,
-      "courseDeg": null,
-      "navStatus": "Immobile ou très lent",
-      "statusGroup": "Anchored",
-      "destination": "MONTOIR",
-      "lastDeparturePort": {
-        "name": "Non connu",
-        "country": "non confirmé"
-      },
-      "eta": "2026-12-06T10:00:00.000Z",
       "anchorStartedAt": null,
       "position": {
-        "lat": 47.30472,
-        "lon": -2.11596
+        "lat": 47.112116666666665,
+        "lon": -2.474146666666667
       },
-      "updatedAt": "2026-12-06 22:05:54.531869778 +0000 UTC",
-      "areaName": "Estuaire de la Loire / Saint-Nazaire",
-      "cargoContext": "Position réelle captée depuis le signal public du navire ; détails statiques conservés par MMSI quand le flux les transmet.",
-      "sourceConfidence": "high"
-    },
-    {
-      "mmsi": "210254000",
-      "imo": "9870678",
-      "name": "TOSCA",
-      "callSign": "5BUW5  ",
-      "flagCountry": "Inconnu",
-      "flagCode": "",
-      "vesselType": "Tanker",
-      "vesselTypeGroup": "Tanker",
-      "lengthM": 110,
-      "beamM": 18,
-      "grossTonnage": 0,
-      "speedKnots": 0.1,
-      "headingDeg": 198,
-      "courseDeg": 142.2,
-      "navStatus": "Au mouillage",
-      "statusGroup": "Anchored",
-      "destination": "FRDON",
-      "lastDeparturePort": {
-        "name": "Non connu",
-        "country": "non confirmé"
-      },
-      "eta": "2026-12-04T05:00:00.000Z",
-      "anchorStartedAt": "2026-12-06 13:55:41.690818472 +0000 UTC",
-      "position": {
-        "lat": 47.12483833333333,
-        "lon": -2.42091
-      },
-      "updatedAt": "2026-12-06 22:04:56.027917175 +0000 UTC",
+      "updatedAt": "2026-12-07 03:45:13.902211884 +0000 UTC",
       "areaName": "Mouillage extérieur sud Loire",
       "cargoContext": "Position réelle captée depuis le signal public du navire ; détails statiques conservés par MMSI quand le flux les transmet.",
       "sourceConfidence": "high"
@@ -625,74 +555,12 @@
         "country": "non confirmé"
       },
       "eta": "2026-11-28T21:26:00.000Z",
-      "anchorStartedAt": null,
+      "anchorStartedAt": "2026-12-06 22:03:13.316016472 +0000 UTC",
       "position": {
-        "lat": 47.29087,
-        "lon": -2.03241
+        "lat": 47.29085,
+        "lon": -2.0324
       },
-      "updatedAt": "2026-12-06 22:03:13.316016472 +0000 UTC",
-      "areaName": "Estuaire de la Loire / Saint-Nazaire",
-      "cargoContext": "Position réelle captée depuis le signal public du navire ; détails statiques conservés par MMSI quand le flux les transmet.",
-      "sourceConfidence": "high"
-    },
-    {
-      "mmsi": "227006810",
-      "imo": "",
-      "name": "VB NOIRMOUTIER",
-      "flagCountry": "France",
-      "flagCode": "FR",
-      "vesselType": "Navire AIS",
-      "vesselTypeGroup": "Other",
-      "lengthM": 0,
-      "grossTonnage": 0,
-      "speedKnots": 0,
-      "headingDeg": 0,
-      "courseDeg": null,
-      "navStatus": "Immobile ou très lent",
-      "statusGroup": "Anchored",
-      "destination": "Non déclarée",
-      "lastDeparturePort": {
-        "name": "Non connu",
-        "country": "non confirmé"
-      },
-      "anchorStartedAt": "2026-12-05 21:59:15.832362546 +0000 UTC",
-      "position": {
-        "lat": 47.26792,
-        "lon": -2.20146
-      },
-      "updatedAt": "2026-12-06 22:03:23.459026859 +0000 UTC",
-      "areaName": "Estuaire de la Loire / Saint-Nazaire",
-      "cargoContext": "Position réelle captée depuis le signal public du navire ; détails statiques conservés par MMSI quand le flux les transmet.",
-      "sourceConfidence": "high"
-    },
-    {
-      "mmsi": "228067800",
-      "imo": "9746906",
-      "name": "VB OURAGAN",
-      "callSign": "FIVA   ",
-      "flagCountry": "France",
-      "flagCode": "FR",
-      "vesselType": "Service vessel",
-      "vesselTypeGroup": "Service",
-      "lengthM": 30,
-      "beamM": 10,
-      "grossTonnage": 0,
-      "speedKnots": 0,
-      "headingDeg": 0,
-      "courseDeg": null,
-      "navStatus": "Immobile ou très lent",
-      "statusGroup": "Anchored",
-      "destination": "SAINT NAZAIRE",
-      "lastDeparturePort": {
-        "name": "Non connu",
-        "country": "non confirmé"
-      },
-      "anchorStartedAt": null,
-      "position": {
-        "lat": 47.26764,
-        "lon": -2.2016
-      },
-      "updatedAt": "2026-12-06 22:04:17.878497261 +0000 UTC",
+      "updatedAt": "2026-12-07 03:45:22.668205019 +0000 UTC",
       "areaName": "Estuaire de la Loire / Saint-Nazaire",
       "cargoContext": "Position réelle captée depuis le signal public du navire ; détails statiques conservés par MMSI quand le flux les transmet.",
       "sourceConfidence": "high"
@@ -710,8 +578,8 @@
       "beamM": 8,
       "grossTonnage": 0,
       "speedKnots": 0,
-      "headingDeg": 95,
-      "courseDeg": 334.9,
+      "headingDeg": 96,
+      "courseDeg": 268.3,
       "navStatus": "En route au moteur",
       "statusGroup": "Underway",
       "destination": "YEU",
@@ -722,59 +590,95 @@
       "eta": "2026-12-04T14:00:00.000Z",
       "anchorStartedAt": null,
       "position": {
-        "lat": 47.305553333333336,
-        "lon": -2.08149
+        "lat": 47.30556,
+        "lon": -2.081485
       },
-      "updatedAt": "2026-12-06 22:05:10.47787858 +0000 UTC",
+      "updatedAt": "2026-12-07 03:50:09.039748137 +0000 UTC",
       "areaName": "Estuaire de la Loire / Saint-Nazaire",
       "cargoContext": "Position réelle captée depuis le signal public du navire ; détails statiques conservés par MMSI quand le flux les transmet.",
       "sourceConfidence": "high"
     },
     {
       "mmsi": "228484600",
-      "imo": "",
+      "imo": "1047079",
       "name": "AUGUSTIN FRESNEL",
+      "callSign": "FNZS",
       "flagCountry": "France",
       "flagCode": "FR",
-      "vesselType": "Navire AIS",
+      "vesselType": "AIS type 90",
       "vesselTypeGroup": "Other",
-      "lengthM": 0,
+      "lengthM": 54,
+      "beamM": 14,
       "grossTonnage": 0,
       "speedKnots": 0,
       "headingDeg": 99,
-      "courseDeg": 200.3,
+      "courseDeg": 166.2,
       "navStatus": "Amarré",
       "statusGroup": "Moored",
-      "destination": "Non déclarée",
+      "destination": "SAINT-NAZAIRE",
       "lastDeparturePort": {
         "name": "Non connu",
         "country": "non confirmé"
       },
+      "eta": "2026-12-02T11:00:00.000Z",
       "anchorStartedAt": null,
       "position": {
-        "lat": 47.27796333333333,
-        "lon": -2.1998816666666667
+        "lat": 47.27796,
+        "lon": -2.19988
       },
-      "updatedAt": "2026-12-06 22:03:15.330167377 +0000 UTC",
+      "updatedAt": "2026-12-07 03:50:32.783373307 +0000 UTC",
       "areaName": "Estuaire de la Loire / Saint-Nazaire",
       "cargoContext": "Position réelle captée depuis le signal public du navire ; détails statiques conservés par MMSI quand le flux les transmet.",
       "sourceConfidence": "high"
     },
     {
-      "mmsi": "228174580",
+      "mmsi": "229632000",
+      "imo": "9669653",
+      "name": "CIELO DI GAETA",
+      "callSign": "9HA3467",
+      "flagCountry": "Malta",
+      "flagCode": "MT",
+      "vesselType": "Tanker",
+      "vesselTypeGroup": "Tanker",
+      "lengthM": 183,
+      "beamM": 32,
+      "grossTonnage": 0,
+      "speedKnots": 0,
+      "headingDeg": 267,
+      "courseDeg": 332.2,
+      "navStatus": "Amarré",
+      "statusGroup": "Moored",
+      "destination": "FR DON",
+      "lastDeparturePort": {
+        "name": "Non connu",
+        "country": "non confirmé"
+      },
+      "eta": "2026-12-01T00:00:00.000Z",
+      "anchorStartedAt": null,
+      "position": {
+        "lat": 47.30556166666667,
+        "lon": -2.0969583333333333
+      },
+      "updatedAt": "2026-12-07 03:49:06.987001315 +0000 UTC",
+      "areaName": "Estuaire de la Loire / Saint-Nazaire",
+      "cargoContext": "Position réelle captée depuis le signal public du navire ; détails statiques conservés par MMSI quand le flux les transmet.",
+      "sourceConfidence": "high"
+    },
+    {
+      "mmsi": "228248000",
       "imo": "",
-      "name": "CERCLE D OR",
+      "name": "F/V LA MORDOREE",
       "flagCountry": "France",
       "flagCode": "FR",
       "vesselType": "Navire AIS",
       "vesselTypeGroup": "Other",
       "lengthM": 0,
       "grossTonnage": 0,
-      "speedKnots": 102.3,
+      "speedKnots": 8.8,
       "headingDeg": 0,
-      "courseDeg": 360,
-      "navStatus": "En route",
-      "statusGroup": "Underway",
+      "courseDeg": 234.5,
+      "navStatus": "En pêche",
+      "statusGroup": "Working",
       "destination": "Non déclarée",
       "lastDeparturePort": {
         "name": "Non connu",
@@ -782,27 +686,27 @@
       },
       "anchorStartedAt": null,
       "position": {
-        "lat": 47.29700833333333,
-        "lon": -2.5132883333333336
+        "lat": 47.237613333333336,
+        "lon": -2.6424366666666668
       },
-      "updatedAt": "2026-12-06 22:06:38.776119871 +0000 UTC",
+      "updatedAt": "2026-12-07 03:50:33.43464462 +0000 UTC",
       "areaName": "Mouillage extérieur au large de La Baule",
       "cargoContext": "Position réelle captée depuis le signal public du navire ; détails statiques conservés par MMSI quand le flux les transmet.",
       "sourceConfidence": "high"
     },
     {
-      "mmsi": "246571000",
+      "mmsi": "228364000",
       "imo": "",
-      "name": "FRISIAN SPRING",
-      "flagCountry": "Netherlands",
-      "flagCode": "NL",
+      "name": "F/V PAPI PAUL",
+      "flagCountry": "France",
+      "flagCode": "FR",
       "vesselType": "Navire AIS",
       "vesselTypeGroup": "Other",
       "lengthM": 0,
       "grossTonnage": 0,
-      "speedKnots": 2.2,
-      "headingDeg": 142,
-      "courseDeg": 124.6,
+      "speedKnots": 9.9,
+      "headingDeg": 0,
+      "courseDeg": 212.3,
       "navStatus": "En route au moteur",
       "statusGroup": "Underway",
       "destination": "Non déclarée",
@@ -812,76 +716,40 @@
       },
       "anchorStartedAt": null,
       "position": {
-        "lat": 47.12259666666667,
-        "lon": -2.39447
+        "lat": 47.282270000000004,
+        "lon": -2.6046133333333334
       },
-      "updatedAt": "2026-12-06 22:01:57.063435824 +0000 UTC",
-      "areaName": "Mouillage extérieur sud Loire",
+      "updatedAt": "2026-12-07 03:49:21.086916272 +0000 UTC",
+      "areaName": "Mouillage extérieur au large de La Baule",
       "cargoContext": "Position réelle captée depuis le signal public du navire ; détails statiques conservés par MMSI quand le flux les transmet.",
       "sourceConfidence": "high"
     },
     {
-      "mmsi": "636021944",
-      "imo": "9935636",
-      "name": "KRITI ENERGY",
-      "callSign": "5LGL4  ",
-      "flagCountry": "Liberia",
-      "flagCode": "LR",
-      "vesselType": "Tanker",
-      "vesselTypeGroup": "Tanker",
-      "lengthM": 274,
-      "beamM": 48,
-      "grossTonnage": 0,
-      "speedKnots": 0,
-      "headingDeg": 86,
-      "courseDeg": 313.6,
-      "navStatus": "Amarré",
-      "statusGroup": "Moored",
-      "destination": "FRDON",
-      "lastDeparturePort": {
-        "name": "Non connu",
-        "country": "non confirmé"
-      },
-      "eta": "2026-11-28T21:00:00.000Z",
-      "anchorStartedAt": null,
-      "position": {
-        "lat": 47.30527666666667,
-        "lon": -2.1052166666666667
-      },
-      "updatedAt": "2026-12-06 22:03:39.508777194 +0000 UTC",
-      "areaName": "Estuaire de la Loire / Saint-Nazaire",
-      "cargoContext": "Position réelle captée depuis le signal public du navire ; détails statiques conservés par MMSI quand le flux les transmet.",
-      "sourceConfidence": "high"
-    },
-    {
-      "mmsi": "228505600",
-      "imo": "9475181",
-      "name": "TVO MARINER",
-      "callSign": "FPEB   ",
+      "mmsi": "228472900",
+      "imo": "",
+      "name": "NEOLINER ORIGIN",
       "flagCountry": "France",
       "flagCode": "FR",
-      "vesselType": "Cargo",
-      "vesselTypeGroup": "Cargo",
-      "lengthM": 88,
-      "beamM": 20,
+      "vesselType": "Navire AIS",
+      "vesselTypeGroup": "Other",
+      "lengthM": 0,
       "grossTonnage": 0,
-      "speedKnots": 0,
-      "headingDeg": 242,
-      "courseDeg": 275.4,
-      "navStatus": "Amarré",
-      "statusGroup": "Moored",
-      "destination": "FR MTX",
+      "speedKnots": 11.8,
+      "headingDeg": 52,
+      "courseDeg": 53.8,
+      "navStatus": "En route au moteur",
+      "statusGroup": "Underway",
+      "destination": "Non déclarée",
       "lastDeparturePort": {
         "name": "Non connu",
         "country": "non confirmé"
       },
-      "eta": "2026-12-04T05:00:00.000Z",
       "anchorStartedAt": null,
       "position": {
-        "lat": 47.29643,
-        "lon": -2.152508333333333
+        "lat": 47.24854833333333,
+        "lon": -2.2258833333333334
       },
-      "updatedAt": "2026-12-06 22:05:42.821579512 +0000 UTC",
+      "updatedAt": "2026-12-07 03:48:28.863950745 +0000 UTC",
       "areaName": "Estuaire de la Loire / Saint-Nazaire",
       "cargoContext": "Position réelle captée depuis le signal public du navire ; détails statiques conservés par MMSI quand le flux les transmet.",
       "sourceConfidence": "high"
@@ -899,7 +767,7 @@
       "beamM": 10,
       "grossTonnage": 0,
       "speedKnots": 0,
-      "headingDeg": 246,
+      "headingDeg": 244,
       "courseDeg": 267.4,
       "navStatus": "Amarré",
       "statusGroup": "Moored",
@@ -911,10 +779,42 @@
       "eta": "2027-01-01T00:00:00.000Z",
       "anchorStartedAt": null,
       "position": {
-        "lat": 47.29810666666666,
-        "lon": -2.1471483333333334
+        "lat": 47.298091666666664,
+        "lon": -2.1471549999999997
       },
-      "updatedAt": "2026-12-06 22:04:46.665419318 +0000 UTC",
+      "updatedAt": "2026-12-07 03:46:43.715216924 +0000 UTC",
+      "areaName": "Estuaire de la Loire / Saint-Nazaire",
+      "cargoContext": "Position réelle captée depuis le signal public du navire ; détails statiques conservés par MMSI quand le flux les transmet.",
+      "sourceConfidence": "high"
+    },
+    {
+      "mmsi": "228067800",
+      "imo": "9746906",
+      "name": "VB OURAGAN",
+      "callSign": "FIVA   ",
+      "flagCountry": "France",
+      "flagCode": "FR",
+      "vesselType": "Service vessel",
+      "vesselTypeGroup": "Service",
+      "lengthM": 30,
+      "beamM": 10,
+      "grossTonnage": 0,
+      "speedKnots": 0,
+      "headingDeg": 26,
+      "courseDeg": 248.6,
+      "navStatus": "En route au moteur",
+      "statusGroup": "Underway",
+      "destination": "SAINT NAZAIRE",
+      "lastDeparturePort": {
+        "name": "Non connu",
+        "country": "non confirmé"
+      },
+      "anchorStartedAt": null,
+      "position": {
+        "lat": 47.267646666666664,
+        "lon": -2.2015966666666666
+      },
+      "updatedAt": "2026-12-07 03:50:45.462110858 +0000 UTC",
       "areaName": "Estuaire de la Loire / Saint-Nazaire",
       "cargoContext": "Position réelle captée depuis le signal public du navire ; détails statiques conservés par MMSI quand le flux les transmet.",
       "sourceConfidence": "high"
@@ -933,7 +833,7 @@
       "grossTonnage": 0,
       "speedKnots": 0,
       "headingDeg": 0,
-      "courseDeg": 321.8,
+      "courseDeg": 221.7,
       "navStatus": "En route au moteur",
       "statusGroup": "Underway",
       "destination": "SAINT-NAZAIRE",
@@ -944,10 +844,10 @@
       "eta": "2027-10-12T11:00:00.000Z",
       "anchorStartedAt": null,
       "position": {
-        "lat": 47.26869,
-        "lon": -2.20147
+        "lat": 47.26869333333333,
+        "lon": -2.201478333333333
       },
-      "updatedAt": "2026-12-06 22:06:41.603001047 +0000 UTC",
+      "updatedAt": "2026-12-07 03:50:47.756957108 +0000 UTC",
       "areaName": "Estuaire de la Loire / Saint-Nazaire",
       "cargoContext": "Position réelle captée depuis le signal public du navire ; détails statiques conservés par MMSI quand le flux les transmet.",
       "sourceConfidence": "high"
@@ -964,7 +864,7 @@
       "grossTonnage": 0,
       "speedKnots": 0,
       "headingDeg": 0,
-      "courseDeg": 309.8,
+      "courseDeg": 234.4,
       "navStatus": "En route au moteur",
       "statusGroup": "Underway",
       "destination": "Non déclarée",
@@ -974,10 +874,10 @@
       },
       "anchorStartedAt": null,
       "position": {
-        "lat": 47.26824833333333,
-        "lon": -2.2011883333333335
+        "lat": 47.26822666666667,
+        "lon": -2.20119
       },
-      "updatedAt": "2026-12-06 22:04:38.514031412 +0000 UTC",
+      "updatedAt": "2026-12-07 03:50:32.490407912 +0000 UTC",
       "areaName": "Estuaire de la Loire / Saint-Nazaire",
       "cargoContext": "Position réelle captée depuis le signal public du navire ; détails statiques conservés par MMSI quand le flux les transmet.",
       "sourceConfidence": "high"
@@ -995,8 +895,8 @@
       "beamM": 10,
       "grossTonnage": 0,
       "speedKnots": 0,
-      "headingDeg": 23,
-      "courseDeg": 352.9,
+      "headingDeg": 24,
+      "courseDeg": 225.8,
       "navStatus": "En route au moteur",
       "statusGroup": "Underway",
       "destination": "ST NAZAIRE",
@@ -1007,10 +907,10 @@
       "eta": "2027-05-30T15:00:00.000Z",
       "anchorStartedAt": null,
       "position": {
-        "lat": 47.267354999999995,
-        "lon": -2.2017983333333335
+        "lat": 47.267338333333335,
+        "lon": -2.2017966666666666
       },
-      "updatedAt": "2026-12-06 22:02:34.237694467 +0000 UTC",
+      "updatedAt": "2026-12-07 03:50:44.211075299 +0000 UTC",
       "areaName": "Estuaire de la Loire / Saint-Nazaire",
       "cargoContext": "Position réelle captée depuis le signal public du navire ; détails statiques conservés par MMSI quand le flux les transmet.",
       "sourceConfidence": "high"
